@@ -223,7 +223,7 @@ public class JobDescriptionExtractionData
     public string WorkHours { get; set; } = string.Empty;
     public string ApplicationInstructions { get; set; } = string.Empty;
     public string ApplicationUrl { get; set; } = string.Empty;
-    public DateTime? PostedDate { get; set; }
-    public DateTime? ExpiryDate { get; set; }
+    public DateTime? PostedDate { get; set; } = null;
+    public DateTime? ExpiryDate { get; set; } = null;
     public string Department { get; set; } = string.Empty;
 }

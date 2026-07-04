@@ -389,7 +389,9 @@ public class CertificationExtraction
 {
     public string Name { get; set; } = string.Empty;
     public string IssuingOrganization { get; set; } = string.Empty;
+    [JsonConverter(typeof(PresentDateConverter))]
     public DateTime? IssueDate { get; set; }
+    [JsonConverter(typeof(PresentDateConverter))]
     public DateTime? ExpirationDate { get; set; }
     public string CredentialUrl { get; set; } = string.Empty;
 }
